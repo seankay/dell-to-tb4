@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+set -o nounset
+set -o errexit
+
+ddcutil setvcp 60 0x19
